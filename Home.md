@@ -1,5 +1,11 @@
 Welcome to the htputSDK wiki!
 
+`Download`
+[https://github.com/jamesheck2019/htputSDK/releases](https://github.com/jamesheck2019/htputSDK/releases)<br>
+<br>
+[![NuGet version (BlackBeltCoder.Silk)](https://img.shields.io/nuget/v/DeQmaTech.htputSDK.svg?style=plastic)](https://www.nuget.org/packages/DeQmaTech.htputSDK/)
+
+
 # Code simple:
 ```vb.net
 Dim clnt As htputSDK.IClient = New htputSDK.HClient()
