@@ -1,6 +1,6 @@
 ## htputSDK
 
-`Download:`[https://github.com/loudKode/htputSDK/releases](https://github.com/loudKode/htputSDK/releases)<br>
+`Download:`[https://github.com/jamesheck2019/htputSDK/releases](https://github.com/jamesheck2019/htputSDK/releases)<br>
 `NuGet:`
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.htputSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.htputSDK)<br>
 
